@@ -1,0 +1,31 @@
+model,series,MAE,RMSE,MAPE,n_test,family
+Naive,citywide,888.54,1239.53,30.08,184,Baseline
+Naive,BRONX,494.05,760.81,51.04,184,Baseline
+Naive,BROOKLYN,172.27,275.97,23.36,184,Baseline
+Naive,MANHATTAN,147.47,211.96,24.88,184,Baseline
+Naive,QUEENS,162.24,245.2,28.07,184,Baseline
+Naive,STATEN ISLAND,21.98,27.4,57.62,184,Baseline
+SeasonalNaive7,citywide,519.57,724.62,21.74,184,Baseline
+SeasonalNaive7,BRONX,438.34,676.61,53.74,184,Baseline
+SeasonalNaive7,BROOKLYN,107.86,172.33,19.54,184,Baseline
+SeasonalNaive7,MANHATTAN,92.7,122.91,20.3,184,Baseline
+SeasonalNaive7,QUEENS,110.57,151.21,25.95,184,Baseline
+SeasonalNaive7,STATEN ISLAND,19.22,25.17,52.19,184,Baseline
+LinearRegression,citywide,599.22,818.04,24.5,184,Feature-based
+LinearRegression,BRONX,469.65,724.49,55.94,184,Feature-based
+LinearRegression,BROOKLYN,106.7,149.2,18.22,184,Feature-based
+LinearRegression,MANHATTAN,75.25,99.55,16.42,184,Feature-based
+LinearRegression,QUEENS,103.63,130.08,22.59,184,Feature-based
+LinearRegression,STATEN ISLAND,11.74,17.42,25.3,184,Feature-based
+ARIMA,citywide,844.14,1001.55,36.93,184,Autoregressive
+ARIMA,BRONX,498.35,721.74,61.66,184,Autoregressive
+ARIMA,BROOKLYN,139.32,184.25,26.23,184,Autoregressive
+ARIMA,MANHATTAN,150.14,180.07,32.93,184,Autoregressive
+ARIMA,QUEENS,137.24,165.19,33.97,184,Autoregressive
+ARIMA,STATEN ISLAND,22.59,26.32,62.78,184,Autoregressive
+SARIMA,citywide,592.08,747.79,30.16,184,Autoregressive
+SARIMA,BRONX,415.46,689.06,41.71,184,Autoregressive
+SARIMA,BROOKLYN,126.49,177.84,25.19,184,Autoregressive
+SARIMA,MANHATTAN,100.2,127.75,23.51,184,Autoregressive
+SARIMA,QUEENS,107.74,157.7,25.5,184,Autoregressive
+SARIMA,STATEN ISLAND,42.09,48.43,119.93,184,Autoregressive
